@@ -1,4 +1,4 @@
-# The labels of Verticopolis/.github, applied by the Sync labels workflow
+# The labels of gumlark/.github, applied by the Sync labels workflow
 # (.github/workflows/sync-labels.yml) on a push to main that changes this file,
 # daily, and by hand. Keep each entry's shape: `name`, then a quoted six-digit
 # `color`, then `description`. Colors are quoted so a YAML reader cannot turn a
