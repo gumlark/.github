@@ -5,7 +5,7 @@ The organization's shared files. `profile/README.md` is the page at
 
 ## Defaults for every repository
 
-GitHub uses these in any Verticopolis repository that has no file of its own:
+GitHub uses these in any of the organization's repositories that has no file of its own:
 
 | File | What it is |
 | --- | --- |
