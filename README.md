@@ -1,7 +1,7 @@
-# Verticopolis/.github
+# gumlark/.github
 
 The organization's shared files. `profile/README.md` is the page at
-[github.com/Verticopolis](https://github.com/Verticopolis).
+[github.com/gumlark](https://github.com/gumlark).
 
 ## Defaults for every repository
 
@@ -47,7 +47,7 @@ permissions:
   contents: read
 jobs:
   description:
-    uses: Verticopolis/.github/.github/workflows/pr-template.yml@main
+    uses: gumlark/.github/.github/workflows/pr-template.yml@main
 ```
 
 `pr-template.yml` runs on `ubuntu-latest`. A private repository with its own
@@ -62,7 +62,7 @@ writing for:
 ```sh
 node checks/pr-template-check.ts --root ../engine --body-file body.md
 node checks/issue-form-check.ts --root ../engine --form bug_report --body-file issue.md
-GH_REPO=Verticopolis/engine node checks/sync-labels.ts --root ../engine --dry-run
+GH_REPO=gumlark/verticopolis-engine node checks/sync-labels.ts --root ../engine --dry-run
 ```
 
 Build and test:
@@ -102,8 +102,8 @@ locked tag has moved upstream.
 - **A tag that moved upstream** fails the check. Read the action's history
   first, then run `gh actions-lock --relock`.
 - **A new third-party action needs the organization's OK first.** Workflows
-  in the Verticopolis organization may use actions from GitHub (`actions/*`,
-  `github/*`), from Verticopolis itself, and an allow-list in the
+  in the gumlark organization may use actions from GitHub (`actions/*`,
+  `github/*`), from gumlark itself, and an allow-list in the
   organization's Actions settings (now `Swatinem/rust-cache`,
   `taiki-e/install-action` and `rust-lang/crates-io-auth-action`). A run that
   calls any other action fails to start. Ask the owner to add it before the

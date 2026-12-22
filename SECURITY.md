@@ -18,9 +18,9 @@ issues are visible to everyone and can put players at risk before a fix ships.
 Report it privately through GitHub's Private Vulnerability Reporting on the
 repository it affects:
 
-- [The game (Verticopolis/web)](https://github.com/Verticopolis/web/security/advisories/new)
-- [The engine (Verticopolis/engine)](https://github.com/Verticopolis/engine/security/advisories/new)
-- [The components (Verticopolis/components)](https://github.com/Verticopolis/components/security/advisories/new)
+- [The game (gumlark/verticopolis-web)](https://github.com/gumlark/verticopolis-web/security/advisories/new)
+- [The engine (gumlark/verticopolis-engine)](https://github.com/gumlark/verticopolis-engine/security/advisories/new)
+- [The components (gumlark/verticopolis-components)](https://github.com/gumlark/verticopolis-components/security/advisories/new)
 
 Describe the issue, its impact and the steps to reproduce it, with the version
 you used. Imported save data (`.vctower` and `.TDT` files) is the main way

@@ -98,7 +98,7 @@ problem we actually hit.
 - Review rules shared by every repository (the hot-path checklist, the test
   rules) live in the review overrides, `bmad-code-review.toml` and
   `gds-code-review.toml`, which read the one hot-path page in
-  Verticopolis/web.
+  gumlark/verticopolis-web.
 - A hand-written skill lives beside the installed ones in `.agents/skills/`
   and is copied to every repository with the same same-day rule.
 

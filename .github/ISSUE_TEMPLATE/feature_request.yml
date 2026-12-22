@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Ideas for the game itself (new rooms, modes, tools) are best filed on [Verticopolis/web](https://github.com/Verticopolis/web/issues/new/choose), where the form asks which game mode the idea is for.
+        Ideas for the game itself (new rooms, modes, tools) are best filed on [gumlark/verticopolis-web](https://github.com/gumlark/verticopolis-web/issues/new/choose), where the form asks which game mode the idea is for.
   - type: textarea
     id: problem
     attributes:

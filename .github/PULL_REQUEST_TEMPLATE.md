@@ -31,7 +31,7 @@ Closes #
 <!--
 A change to a hot path (the engine step, rendering, the frame loop, saves and
 the other surfaces in section 1 of the hot-path review page,
-https://github.com/Verticopolis/web/blob/main/docs/performance/hot-path-review.md)
+https://github.com/gumlark/verticopolis-web/blob/main/docs/performance/hot-path-review.md)
 fills in the note from section 5 of that page. Any other change may replace the
 first line below with "n/a: <reason>". The second line links the section 6
 review record once a review has posted it on this PR, or says

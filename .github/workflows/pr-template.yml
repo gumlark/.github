@@ -47,7 +47,7 @@ jobs:
       - name: Check out the shared checks
         uses: actions/checkout@v7.0.1
         with:
-          repository: Verticopolis/.github
+          repository: gumlark/.github
           ref: main
           path: org
           persist-credentials: false
