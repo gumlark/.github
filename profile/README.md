@@ -36,7 +36,7 @@ classic SimTower.
 Every job is a tower in trouble or an empty lot, with a budget, a deadline and
 a boss who wants change back. For Windows, coming soon to itch.io.
 
-[See it on itch.io](https://verticopolis.itch.io/blueprints) ·
+[See it on itch.io](https://gumlark.itch.io/blueprints) ·
 [Watch the trailer](https://www.youtube.com/watch?v=OivJRQzy0Bg)
 
 ## Verticopolis repositories
