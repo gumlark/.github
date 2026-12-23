@@ -39,28 +39,32 @@ a boss who wants change back. For Windows and Linux, coming soon to itch.io and 
 [See it on itch.io](https://gumlark.itch.io/blueprints) ·
 [Watch the trailer](https://www.youtube.com/watch?v=OivJRQzy0Bg)
 
-## Verticopolis repositories
+## Repositories
 
 | Repository | What it holds |
 | --- | --- |
-| [gumlark/verticopolis-web](https://github.com/gumlark/verticopolis-web) | The game at [verticopolis.com](https://verticopolis.com) and its player's manual. **Start here** to report a bug, suggest an idea or contribute. |
+| [gumlark/blipit-legends](https://github.com/gumlark/blipit-legends) | BlipIt Baseball Legends, the game at [blipit.net](https://blipit.net/), and its help site. Report its bugs and suggest ideas here. |
+| [gumlark/verticopolis-web](https://github.com/gumlark/verticopolis-web) | Verticopolis, the game at [verticopolis.com](https://verticopolis.com), and its player's manual. **Start here** to report a Verticopolis bug, suggest an idea or contribute. |
 | [gumlark/verticopolis-engine](https://github.com/gumlark/verticopolis-engine) | The Rust simulation engine (the `verticopolis-engine` crate), its WebAssembly package `@verticopolis/engine`, the conformance suite and the [engine docs](https://docs.verticopolis.com/). |
 | [gumlark/verticopolis-components](https://github.com/gumlark/verticopolis-components) | `@verticopolis/components`: the renderer, the Windows 95 windows and menus, the procedural sprites and audio a frontend builds on. |
 | [gumlark/verticopolis-storage](https://github.com/gumlark/verticopolis-storage) | [`@verticopolis/storage`](https://www.npmjs.com/package/@verticopolis/storage): save storage for any game, with atomic writes and a backup, in a browser (IndexedDB), a desktop shell, or files on disk. It knows no game and no engine. |
 
-The web game runs the engine and draws with the components, both from their
-npm packages. The engine and the components were split out of the game's
+Verticopolis's web game runs the engine and draws with the components, both from
+their npm packages. The engine and the components were split out of the game's
 repository with their full history, so `git log` and `git blame` still reach
 every line's first commit. The storage package is new and stands on its own:
 any game can keep its saves with it. Issues are welcome in every repository.
 
 ## License
 
-The **source code** in the four repositories above is [MIT](https://github.com/gumlark/verticopolis-web/blob/main/LICENSE).
-The original **art and audio** are [CC BY 4.0](https://github.com/gumlark/verticopolis-web/blob/main/ASSETS-LICENSE.md).
+The **source code** in the four Verticopolis repositories above is [MIT](https://github.com/gumlark/verticopolis-web/blob/main/LICENSE).
+Their original **art and audio** are [CC BY 4.0](https://github.com/gumlark/verticopolis-web/blob/main/ASSETS-LICENSE.md).
 
 The Verticopolis™ name and logo are trademarks of the Verticopolis project.
 Neither license grants permission to use them; you may fork and share the code,
 but please give your version its own name. Verticopolis is built clean-room,
 uses none of the original game's code or assets, and is not affiliated with or
 endorsed by the makers of SimTower.
+
+BlipIt Baseball Legends is
+[GPL-3.0-or-later](https://github.com/gumlark/blipit-legends/blob/master/LICENSE).
